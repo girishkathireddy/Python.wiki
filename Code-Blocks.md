@@ -58,3 +58,59 @@
 	1.data = [ np.random.choice(array) for _ in range(1000) ]
 	2.data =np.random.randint(10,size=1000)
 ```
+
+## CSV 
+```
+	    import csv
+		# check first few liines to see the data
+		with open('resources/diamonds.csv') as csvfile:
+			reader = csv.reader(csvfile)
+			for i, row in enumerate(reader):
+				print(row)
+				if i > 5:
+					break   
+```					
+## Data read Directly from Yahoo
+```
+import pandas_datareader as pdr
+import matplotlib.pyplot as plt
+import pandas as pd
+from datetime import datetime
+
+aapl = pdr.get_data_yahoo(symbols='AAPL', start=datetime(2016, 1, 1), end=datetime(2018, 1, 1))     
+pd.DataFrame.to_csv(aapl, 'aapl.csv')   # Will store data in CSV File.
+
+spy = pdr.get_data_yahoo(symbols='SPY', start=datetime(2016, 1, 1), end=datetime(2018, 1, 1))
+pd.DataFrame.to_csv(spy, 'spy.csv')
+
+df_aapl = pd.read_csv('aapl.csv')
+aapl = list(df_aapl['Adj Close'])
+
+df_spy = pd.read_csv('spy.csv')
+spy = list(df_spy['Adj Close'])
+```				
+
+### Simple Normal Distribution
+```
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.stats import norm
+
+# Plot between mu-5*sigma and mu+5*sigma with .001 steps.
+mu = 2.5
+sigma =2.0
+x_axis = np.arange(mu-5*sigma, mu+5*sigma, 0.001)
+
+plt.plot(x_axis, norm.pdf(x_axis,mu,sigma))
+plt.show()
+```
+
+## Basic T Distribution
+```
+s = rng.standard_t(5, size=10000) 
+binedges=np.linspace(-4,4,60)
+plt.hist(s, bins=binedges, normed=True)
+p = stats.t.pdf(binedges, 5)
+plt.plot(binedges, p, 'r', linewidth=2)   #The correct distribution is Student-t 
+plt.show()
+```
