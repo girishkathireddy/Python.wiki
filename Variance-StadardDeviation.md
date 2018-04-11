@@ -1,6 +1,6 @@
 ## Variance
 - A large variance indicates that the data is spread out; a small variance indicates it is clustered closely around the mean.	
-- ref: https://stackoverflow.com/questions/27600207/why-does-numpy-std-give-a-different-result-to-matlab-std
+- Ref: https://stackoverflow.com/questions/27600207/why-does-numpy-std-give-a-different-result-to-matlab-std
 - np.var(X, ddof=1) # if ddof=1 it will divide x by n-1, if ddof=0 it will divide by n-0
 		 
 ## Standard deviation		
