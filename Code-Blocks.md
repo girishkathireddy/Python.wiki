@@ -61,14 +61,14 @@
 
 ## CSV 
 ```
-	    import csv
-		# check first few liines to see the data
-		with open('resources/diamonds.csv') as csvfile:
-			reader = csv.reader(csvfile)
-			for i, row in enumerate(reader):
-				print(row)
-				if i > 5:
-					break   
+ import csv
+ # check first few liines to see the data
+   with open('resources/diamonds.csv') as csvfile:
+	 reader = csv.reader(csvfile)
+	 for i, row in enumerate(reader):
+		 print(row)
+		 if i > 5:
+		 break   
 ```					
 ## Data read Directly from Yahoo
 ```
