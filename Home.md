@@ -421,7 +421,7 @@ err = norm(x-x_)
 ```
 
 ## AND
-        if row[3] == 'E' and row[2] == 'Ideal':
+if row[3] == 'E' and row[2] == 'Ideal':
 
 ## ndarray
-         Basic way of creating array(Not Recommended). Usualy we create using np.array	
+Basic way of creating array(Not Recommended). Usualy we create using np.array	
