@@ -1,7 +1,9 @@
 ## Correlation  
 - Coorelation is obtained by normalizing covariance by the standard deviation. This is particularly useful when the variables ( xx  and  yy ) are on different scales.
 ## Correlation Matrix
-- corr_mat = [[ corr_xx,  corr_xy ],[ corr_yx,   corr_yy]]
+```
+corr_mat = [[ corr_xx,  corr_xy ],[ corr_yx,   corr_yy]]
+```
 
 # using numpy
 ```
