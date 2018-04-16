@@ -14,11 +14,11 @@
  2   -5
  3    3
  ```
-- Specifying index 
+### Specifying index 
 ```
 obj2 = pd.Series([4, 7, -5, 3], index=['d', 'b', 'a', 'c']) 
 ```
-- Filter
+### Filter
 ```
 print (obj2[obj2 > 0]) 
 output:
@@ -38,7 +38,7 @@ d    4
 a   -5
 
 ```
-- Create a series from dict
+### Series from dict
 ```
 sdata = {'Ohio': 35000, 'Texas': 71000, 'Oregon': 16000, 'Utah': 5000}
 obj3 = pd.Series(sdata)
@@ -49,7 +49,7 @@ Oregon    16000
 Texas     71000
 Utah       5000
 ```
-- sereis from List 
+### Series from List 
 ```
 List1=['Ohio', 'Texas', 'Oregon', 'Utah']
 List2=[35000, 71000, 16000, 5000]
